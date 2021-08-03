@@ -22,4 +22,5 @@ _Assigned these tasks:_
     - add profiling, and with it: see the cost centers in the application to determine what is better between: (a) everything sync and (b) everything async using thin wrappers around pottery primitives (RedisDeque, RedisDict)
 
 _To do:_
+
 Nothing apart from the above Tasks.
