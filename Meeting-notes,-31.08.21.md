@@ -34,5 +34,3 @@ _To do:_
 - follow-up on Jen's request for an access token to openSUSE OpenID Connect instance
 - follow-up on the conversation with Guo Yunhe on opi
 - write more code to achieve better logging/error reporting, and make it compliant for production
-
-Nothing apart from the above Tasks.
