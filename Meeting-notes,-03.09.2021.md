@@ -1,8 +1,15 @@
 ## Meeting notes, 03.09.2021
+Present: Jens, Adrien (took these minutes)
+
+***
+
 __Agreed to__
 * create our own "app" opensuse account for acessing username + passwd services and let us tell the heroes about it (Jens is gonna include that in the email, see below)
 * have Jens deploy a stripped-down version of Nemesis as a distinct Telegram bot, to demo the API
 * determine the division of labour between the API and the "main/ official" consumer of the API (e.g. the rewritten Nemesis bot) hosted in a separate openSUSE repository)
+
+
+***
 
 __Assigned these tasks__
 
@@ -18,6 +25,8 @@ Jens:
 Adrien:
 * will create a separate redis instance for "testing in production"
 * will share some resources about creating docker images with Jens
+
+***
 
 __Things to follow up on__
 
