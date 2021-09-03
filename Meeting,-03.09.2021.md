@@ -1,4 +1,4 @@
-# Minutes, 03.09.2021
+# Meeting, 03.09.2021
 __Agreed to__
 * create our own "app" opensuse account for acessing username + passwd services and let us tell the heroes about it (Jens is gonna include that in the email, see below)
 * have Jens deploy a stripped-down version of Nemesis as a distinct Telegram bot, to demo the API
