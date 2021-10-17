@@ -20,4 +20,4 @@ Present: Jens, Adrien
 - retire Adrien's bot (O'SUSiE) to make room for openGM, after confirming the hypothesis that originality in the verification process matters as much as (if not more than) the type of input the verification requires 
 
 ### Miscellanea
-- Can `uvloop` speed up Jens bot, assuming pyrogram accepts to use it instead of the default asyncio event loop?
+- Can `uvloop` speed up the Telegram bot, assuming pyrogram accepts to use it instead of the default asyncio event loop?
