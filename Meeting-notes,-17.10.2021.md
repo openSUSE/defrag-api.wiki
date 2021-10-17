@@ -15,8 +15,9 @@ Present: Jens, Adrien
 - will refactor with `APIRouter` (https://fastapi.tiangolo.com/tutorial/bigger-applications/), probably removing the need for micro-managing imports
 
 ### Agreed to
-- talk to Onuralp 3.10 vs pypy
-	- Adrien argues that since `defrag` is much more IO-bound than CPU-bound, using pypy offers a very marginal net gain in performance; he is instead of favour of moving to Python 3.10 for improving the legibility of the type annotations and of the general business logic; Jens agrees to some extent but wishes to have more inputs to make a decision
+- talk to Onuralp about 3.10 vs pypy;
+    - the two are mutually exclusive as pypy is not compatible beyond Python ~3.7 
+    - Adrien argues that since `defrag` is much more IO-bound than CPU-bound, using pypy offers a very marginal net gain in performance; he is instead of favour of moving to Python 3.10 for improving the legibility of the type annotations and of the general business logic; Jens agrees to some extent but wishes to have more inputs to make a decision
 - retire Adrien's bot (O'SUSiE) to make room for openGM, after confirming the hypothesis that originality in the verification process matters as much as (if not more than) the type of input the verification requires 
 
 ### Miscellanea
